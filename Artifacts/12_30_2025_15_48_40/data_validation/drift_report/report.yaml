@@ -1,0 +1,93 @@
+Abnormal_URL:
+  drift_status: false
+  p_value: 0.2396742617558991
+DNSRecord:
+  drift_status: false
+  p_value: 0.971456534142284
+Domain_registeration_length:
+  drift_status: false
+  p_value: 1.0
+Favicon:
+  drift_status: false
+  p_value: 0.9999993831997822
+Google_Index:
+  drift_status: false
+  p_value: 0.9914952304622426
+HTTPS_token:
+  drift_status: false
+  p_value: 0.653006152591551
+Iframe:
+  drift_status: false
+  p_value: 0.9997064605886263
+Links_in_tags:
+  drift_status: false
+  p_value: 0.9999999999997877
+Links_pointing_to_page:
+  drift_status: false
+  p_value: 0.9491766928826618
+Page_Rank:
+  drift_status: false
+  p_value: 1.0
+Prefix_Suffix:
+  drift_status: false
+  p_value: 0.9999998099738984
+Redirect:
+  drift_status: false
+  p_value: 0.9970105474352128
+Request_URL:
+  drift_status: false
+  p_value: 0.9995152509457711
+Result:
+  drift_status: false
+  p_value: 1.0
+RightClick:
+  drift_status: false
+  p_value: 1.0
+SFH:
+  drift_status: false
+  p_value: 1.0
+SSLfinal_State:
+  drift_status: false
+  p_value: 0.9970105474352128
+Shortining_Service:
+  drift_status: false
+  p_value: 0.9999654772410788
+Statistical_report:
+  drift_status: false
+  p_value: 0.999999999999956
+Submitting_to_email:
+  drift_status: false
+  p_value: 0.5970291509297161
+URL_Length:
+  drift_status: false
+  p_value: 0.48909262763273814
+URL_of_Anchor:
+  drift_status: false
+  p_value: 1.0
+age_of_domain:
+  drift_status: false
+  p_value: 0.903368877960458
+double_slash_redirecting:
+  drift_status: false
+  p_value: 0.9597114153770513
+having_At_Symbol:
+  drift_status: false
+  p_value: 0.9985597993583677
+having_IP_Address:
+  drift_status: false
+  p_value: 0.9528546927737338
+having_Sub_Domain:
+  drift_status: false
+  p_value: 0.8221844390977682
+on_mouseover:
+  drift_status: false
+  p_value: 0.9995152509457711
+popUpWidnow:
+  drift_status: false
+  p_value: 0.9999890535726116
+port:
+  drift_status: false
+  p_value: 0.9943908690886974
+web_traffic:
+  drift_status: false
+  p_value: 0.7168453975391859
